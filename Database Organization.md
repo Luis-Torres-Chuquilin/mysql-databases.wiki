@@ -38,7 +38,7 @@ SELECT * FROM Country ORDER BY Name LIMIT 5;
 ```
 
 ```sql
-SELECT * FROM Country ORDER BY Name LIMIT 7, 5; // the first 7 is the offset, it will start after the first seven rows
+SELECT * FROM Country ORDER BY Name LIMIT 7, 5; -- the first 7 is the offset, it will start after the first seven rows
 ```
 
 I can add a WHERE clause
@@ -56,11 +56,11 @@ Using other table
 ```sql
 USE scratch;
 
-SELECT * FROM Customer;  // To see the columns
+SELECT * FROM Customer;  -- To see the columns
 
-INSERT INTO customer (name, address, city, state, zip) VALUES ('Fred Flinstone', '123 Colombua', 'California', 'CA','91234'); // Inter data into the table
+INSERT INTO customer (name, address, city, state, zip) VALUES ('Fred Flinstone', '123 Colombua', 'California', 'CA','91234'); -- Insert data into the table
 
-INSERT INTO customer (name, city, state) VALUES ('Luis' , 'Sydney', 'NW'); // Can insert just a few fields
+INSERT INTO customer (name, city, state) VALUES ('Luis' , 'Sydney', 'NW'); -- you are allow to insert just some / little / few fields, not all the fields
 
 ```
 
@@ -100,7 +100,55 @@ INSERT INTO test VALUES ( 1, 'one more', 'everywhere!');
 
 SELECT * FROM test;
 
+SELECT * FROM test WHERE a = 1;
 
+DELETE FROM test WHERE a = 1;
 ```
 
 # Delete Data ( rows )
+
+```js
+SELECT * FROM customer WHERE name LIKE 'Luis%' or name LIKE 'Fred%' ORDER BY name;
+
+SELECT * FROM customer WHERE name = 'Luis';
+
+DELETE FROM customer WHERE name LIKE 'Luis%' or name LIKE 'Fred%';
+```
+
+# NOTE ADDITIONAL
+
+```script
+cmd + shift + return
+```
+
+# Joining queries across tables
+
+```sql
+USE album;
+SELECT * FROM track;
+SELECT * FROM album;
+
+
+SELECT a.artist , a.title , t.track_number , t.title , t.duration
+FROM album AS a
+JOIN track AS t ON a.id = t.album_id;
+
+-- the same result as a table
+SELECT a.artist , a.title , t.track_number , t.title , t.duration
+FROM track AS t
+JOIN album AS a ON   t.album_id = a.id;
+```
+
+# Finding Databases, tables , and columns
+
+```sql
+SHOW DATABASES;
+
+USE databaseName;
+USE scratch;
+USE Animal_Shelt;
+SHOW TABLES;
+
+DESCRIBE tableName;  -- describe the table, list of columns along with their type
+DESCRIBE customer;
+```
