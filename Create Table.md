@@ -29,3 +29,18 @@ SHOW CREATE TABLE test2; -- give you the statement that has already used to crea
 DROP TABLE test2;
 DROP TABLE IF EXISTS test2;
 ```
+
+# Inserting Data
+
+Using other table
+
+```sql
+USE scratch;
+
+SELECT * FROM Customer;  -- To see the columns
+
+INSERT INTO customer (name, address, city, state, zip) VALUES ('Fred Flinstone', '123 Colombua', 'California', 'CA','91234'); -- Insert data into the table
+
+INSERT INTO customer (name, city, state) VALUES ('Luis' , 'Sydney', 'NW'); -- you are allow to insert just some / little / few fields, not all the fields
+
+```
