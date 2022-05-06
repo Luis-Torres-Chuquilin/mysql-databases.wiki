@@ -1,0 +1,72 @@
+<!-- @format -->
+
+# Value functions
+
+```sql
+
+SELECT ABS(-47);
+SELECT ABS(-47.73);
+
+SELECT CEILING(12.2); -- 13
+SELECT CEIL(12.2); -- 13
+
+SELECT FLOOR(12.9); -- 12
+
+SELECT ROUND(17.5); -- 18
+SELECT ROUND(17.4); -- 17
+
+SELECT TRUNCATE(42.973, 1); -- 42.9
+SELECT TRUNCATE(42.973, 2); -- 42.97
+SELECT TRUNCATE(99942.973, -2); -- 99900
+
+```
+
+# Basic math
+
+```sql
+SELECT PI();
+SELECT PI() + 0.000000000000000;
+
+SELECT POWER(8, 2); -- 64
+SELECT POW(8, 2); -- 64
+
+SELECT SQRT(64); -- 8
+SELECT POWER(4096, 1/4); --  8
+
+SELECT RAND(); -- random value
+SELECT RAND(42); -- the same random value
+```
+
+# trigonometry
+
+```sql
+
+SELECT SIN(2);
+SELECT ASIN(.2);
+SELECT COS(PI());
+SELECT ACOS(.5);
+SELECT TAN(PI());
+SELECT ATAN(2);
+SELECT COT(12);
+
+```
+
+# logarithms
+
+```sql
+SELECT LN(2);
+SELECT LOG(2);
+SELECT LOG(10, 100);
+SELECT LOG(2, 65535);
+SELECT LOG2(65535);
+SELECT LOG10(100);
+SELECT EXP(1);
+```
+
+# Degrees and radians
+
+```sql
+SELECT DEGREES(PI());
+SELECT RADIANS(180);
+
+```

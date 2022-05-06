@@ -2,6 +2,12 @@
 
 # MYSQL
 
+- SELECT ROWS
+- INTESERTING DATA
+- UPDATING DATA
+- CREATE TABLE
+- JOINING TABLES # Joining queries across tables
+
 Is a relational database, A relational database is organized in two dimensionals tables comprised oof rows and columns
 
 A relational databae has tables, it could have one table or many.
